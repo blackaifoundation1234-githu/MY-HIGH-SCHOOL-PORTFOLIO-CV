@@ -1,0 +1,1 @@
+Weka video yako hapa, mfano: assets/video/video-yangu.mp4 kisha badilisha jina kwenye index.html (source src).
